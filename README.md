@@ -9,7 +9,7 @@
 
 - 🌱 I’m currently learning **HTML5, CSS3, JavaScript, jQuery, Bootstrap, PHP, MySQL, WordPress**
 
-- 👯 I’m looking to collaborate on [LinkedIn](https://www.linkedin.com/in/asm-abdullah-1b96011a4/)
+- 👯 I’m looking to collaborate on [LinkedIn](https://www.linkedin.com/)
 
 - 💬 Ask me about **Web Design, Web Development, Web Application, WordPress Development**
 
